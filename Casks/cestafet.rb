@@ -6,25 +6,25 @@ cask "cestafet" do
     end
   end
 
-  version "0.3.2"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      sha256 "314926d655c37f46f1861b8ce2e1d0c6908b8878dfa8aae0af56c4c17f51cb8d"
+      sha256 "dcfcaa7281035f9dc06f213a5e7d3f2eb25fd6aa6065dacc626b46e23cac32dc"
       url "https://github.com/orkono/cestafet/releases/download/v#{version}/cestafet_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a8d7ff3c93b3af01ea64014dbb1afce9272c61bade6774d175bcb3e1d3d03cd2"
+      sha256 "6bd553c67f54e8b92ac8200369a778c6fc1d20e6644e1b7630501e506957ee15"
       url "https://github.com/orkono/cestafet/releases/download/v#{version}/cestafet_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d18230f676f63a74bf1742640bfa4bad6c3568f15519075af9bffce2929bb1ee"
+      sha256 "1dfd3d653f5ad4f99ef25d18c006a99133bd6403b79cba3c89eafacafb5880ba"
       url "https://github.com/orkono/cestafet/releases/download/v#{version}/cestafet_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a6de65c7a8d5ff65354a79741153bab8c80f47ff785b395b99cfc68293489b53"
+      sha256 "ccdb0e21b3e08aa9defd6ed04efcf32e8df18b600c28a4187d07acd5e2c23842"
       url "https://github.com/orkono/cestafet/releases/download/v#{version}/cestafet_#{version}_linux_amd64.tar.gz"
     end
   end
